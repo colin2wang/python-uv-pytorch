@@ -1,0 +1,9 @@
+# Ignore virtual environment
+.venv/*
+
+# Ignore PyCharm project files
+.idea/*
+
+# Ignore data input and output
+dataset/*
+output/*
