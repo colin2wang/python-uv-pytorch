@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 
 
 ##给出训练数据以及对应的类别
-def createDataSet():
+def create_data_set():
     _group = np.array([[1.0, 2.0], [1.2, 0.1], [0.1, 1.4], [0.3, 3.5], [1.1, 1.0], [0.5, 1.5]])
     _labels = np.array(['A', 'A', 'B', 'B', 'A', 'B'])
     return _group, _labels
@@ -53,7 +53,7 @@ def kNN_classify(k, dis, X_train, x_train, Y_test):
 
 
 if __name__ == '__main__':
-    group, labels = createDataSet()
+    group, labels = create_data_set()
 
     y_test_group = np.array([[1.0, 2.1], [0.4, 2.0]])
     y_test_labels = kNN_classify(1, 'M', group, labels, y_test_group)

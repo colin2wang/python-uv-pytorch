@@ -7,3 +7,4 @@
 # Ignore data input and output
 dataset/*
 output/*
+checkpoint/*
