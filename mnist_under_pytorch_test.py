@@ -97,7 +97,7 @@ def main():
         transforms.ToTensor(),
         transforms.Normalize((0.1307,), (0.3081,))
     ])
-    mnist_test_dataset = datasets.MNIST(root="dataset", train=False, download=True, transform=transform)
+    mnist_test_dataset = datasets.MNIST(root="dataset/mnist", train=False, download=True, transform=transform)
     test_loader = DataLoader(dataset=mnist_test_dataset, batch_size=1000, shuffle=True)
 
     # 运行测试并获取结果
