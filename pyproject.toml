@@ -11,6 +11,7 @@ dependencies = [
     "xgboost>=3.1.1",
     "scikit-learn>=1.7.2",
     "seaborn>=0.13.2",
+    "notebook>=7.5.0",
 ]
 
 [tool.uv.sources]

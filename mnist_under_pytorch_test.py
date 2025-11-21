@@ -1,10 +1,10 @@
 import os
-import torch
-import numpy as np
-from torchvision import datasets, transforms
-from torch.utils.data import DataLoader
-import torch.nn.functional as F
+
 import matplotlib.pyplot as plt
+import torch
+import torch.nn.functional as F
+from torch.utils.data import DataLoader
+from torchvision import datasets, transforms
 
 # Test re-load model again
 from mnist_under_pytorch_train import Net
